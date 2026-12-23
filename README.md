@@ -1,6 +1,6 @@
-# ✍️ LinkedIn Post Generator
+# LinkedIn Post Generator
 
-An AI-powered writing assistant that generates LinkedIn post drafts based on **topic, language, and length**. It uses **few-shot prompting** with curated examples of existing posts to generate context-aware content with consistent writing styles.
+An AI-powered LinkedIn writing assistant that generates engaging, context-aware post drafts based on user-defined topics, preferred language, and content length. Built using LangChain and Groq LLM APIs, the application leverages **few-shot prompting and example-based retrieval** to incorporate curated LinkedIn posts as contextual references, maintaining consistent writing styles, tone, and structure. It provides a streamlined interface for generating tailored content, helping users create relevant and well-structured LinkedIn posts with minimal manual effort.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
@@ -143,5 +143,7 @@ The application will be available at the local URL displayed in your terminal.
 ---
 
 <p align="center">
-  <b> Created by Anjali Kamal </b>
+  ⭐ <b>Don't forget to star my repositories if you find them useful!</b>
+  <br><br>
+  Made by <b>Anjali Kamal</b>
 </p>
